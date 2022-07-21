@@ -12,7 +12,7 @@ The modpack has about 150 mods, so it's expected that FPS should dip, however 1.
 # Why are the keybinds so different from normal?
 I'm trying to sort by how often you use the key and how dangerous is it to press it, like the drop key (Q by default), so i'm moving them around
 
-# How do I start the mods?
-Check the mod's wiki page, however this wiki will have pages for some mods soon (depends on what I'll figure out in the playthrough).
+# How do I start the mods' progression?
+Check the mod's wiki, however this wiki will have pages for some mods soon (depends on what I'll figure out in the playthrough).
 
 Have fun!
