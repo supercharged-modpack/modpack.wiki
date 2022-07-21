@@ -15,4 +15,11 @@ I'm trying to sort by how often you use the key and how dangerous is it to press
 # How do I start the mods' progression?
 Check the mod's wiki, however this wiki will have pages for some mods soon (depends on what I'll figure out in the playthrough).
 
+# Where can I post a crash?
+Join the discord server at https://discord.gg/BqwnB9fkEk and use #support
+
+# Where can I suggest changes and mods?
+In the discord server linked above, use #modpack-feedback or #mod-suggestions
+Please do note the mods should be modrinth-only
+
 Have fun!
